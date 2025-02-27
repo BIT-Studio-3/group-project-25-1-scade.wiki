@@ -1,24 +1,24 @@
-Sprint 1 - Scrum Master : Daniel
-Sprint Plan
-Features that need to be completed by the team:
+# Sprint 1 - Scrum Master : Daniel
+## Sprint Plan
+Tasks that need to be completed by the team:
 
-Import Issues
+### Import Issues
 Import the issues from the parent repo.
 
-Fix Duplicate Folder
+### Fix Duplicate Folder
 remove the duplicate disasters from the root of the project.
 
-Create Project Board
+### Create Project Board
 create and populate the project board.
 
-Create Coding Standards
+### Create Coding Standards
 create and agree on a list of coding standards based of already in place conventions
 
-Research Relief Organizations
+### Research Relief Organizations
 Browse the internet for relief organizations that may be involved in the case of an emergency for their use in user stories and to see the data displayed on their websites.
 
 
-Task allocation:
+### Task allocation:
 Import Issues: Saskia
 Fix Duplicate Folder: Aston
 Create Project Board: Daniel
@@ -27,13 +27,13 @@ Research Relief Organizations: Group
 
 Deadline: 7/3/25
 
-Sprint Review:
+### Sprint Review:
 
 
-Sprint Retrospect:
+### Sprint Retrospect:
 
 
-Main issues:
+### Main issues:
 
 
-Summary:
+### Summary:
