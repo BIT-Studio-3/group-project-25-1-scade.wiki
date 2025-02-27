@@ -3,7 +3,7 @@
 Tasks that need to be completed by the team:
 
 * ### Import Issues
-* Import the issues from the parent repo.
+Import the issues from the parent repo.
 
 ### Fix Duplicate Folder
 remove the duplicate disasters from the root of the project.
