@@ -1,9 +1,9 @@
 # Sprint 1 - Scrum Master : Daniel
-## Sprint Plan
+
 Tasks that need to be completed by the team:
 
-### Import Issues
-Import the issues from the parent repo.
+* ### Import Issues
+* Import the issues from the parent repo.
 
 ### Fix Duplicate Folder
 remove the duplicate disasters from the root of the project.
