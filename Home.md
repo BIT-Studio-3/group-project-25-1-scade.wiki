@@ -1,0 +1,1 @@
+This project is a collaborative effort among the SCADE group centered around an emergency weather website purpose-built for the public and professionals to keep people informed and up-to-date on emergencies, logistics, and communication.
