@@ -19,11 +19,11 @@ Tasks that need to be completed by the team:
 
 
 ### Task allocation:
-Import Issues: Saskia
-Fix Duplicate Folder: Aston
-Create Project Board: Daniel
-Create Coding Standards: Group
-Research Relief Organizations: Group
+* Import Issues: Saskia
+* Fix Duplicate Folder: Aston
+* Create Project Board: Daniel
+* Create Coding Standards: Group
+* Research Relief Organizations: Group
 
 Deadline: 7/3/25
 
