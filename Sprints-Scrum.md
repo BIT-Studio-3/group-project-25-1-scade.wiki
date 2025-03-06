@@ -28,19 +28,26 @@
 Deadline: 7/3/25
 
 ## Sprint Review:
-
+We started our project with a small but essential workload acknowledging how the first few weeks tend to be the most confusing and least productive weeks in a team. Our workload consisted mainly of housekeeping tasks and group work trying to construct a unified vision of how we work, and our websites design, but we may have to do more work on this goal in our next sprint. The use of agile and the scrum was new to our team and we have adapted to it well. We can develop these skills further by cataloguing our progress further, alongside having the affect of generating evidence for our PDR worksheet. Our next steps our to iron out the plan and how our website is going to be laid out and designed from our user stories while filling out the backlog for future sprints.
 
 ## Sprint Retrospect:
 * ### Aston
     During this sprint, I was able to successfully complete correcting our issue with our website being contained within two unnecessary folders, updated our CSS design to enforce a modern website aesthetic, as well as adding around 14 issues to our backlog for future sprints. Enforcing Agile design principles whilst using the Scrum framework was definitely a challenge and it will take some time to improve my skills with accurately and naturally following them, but I can already see how implementing both of these concepts makes it more efficient to work as a team. 
 
 * ### Eddie
-This sprint I was dedicated to redesigning the index page with updated graphics. That was successful for the most part because the only thing left is to add data/APIs to the cards. the only other thing left is to add the footer. 
+    This sprint I was dedicated to redesigning the index page with updated graphics. That was successful for the most part because the only thing left is to add data/APIs to the cards. the only other thing left is to add the footer. 
 
 * ### Daniel
    I was able to complete all the tasks set out for me, both as a member of the team and a scrum master focusing mainly on adaptability and iterability. the systems I implemented for GitHub were used successfully to keeping mistakes minimal.
 
-## Main issues:
+* ### Saskia
+    
 
+## Main issues:
+   * ### Lack of initial issues
+    This issue has been fixed for the future as we now have a backlog we can draw issues from instead of starting with nothing
+   * ### No team systems in place 
+   * ### Group attendance 
 
 ## Summary:
+We completed all of the work, and now have our rules set out for us going forward, allowing us to take on larger workloads in future sprints without as large of a bottleneck. we
