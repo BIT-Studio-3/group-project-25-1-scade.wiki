@@ -45,9 +45,11 @@ We started our project with a small but essential workload acknowledging how the
 
 ## Main issues:
    * ### Lack of initial issues
-    This issue has been fixed for the future as we now have a backlog we can draw issues from instead of starting with nothing
+    This issue has been fixed for the future as we now have a backlog we can draw issues from instead of starting with nothing.
    * ### No team systems in place 
+    This issue has also been fixed this sprint, but can always be iterated on top of to streamline the process of coding.
    * ### Group attendance 
+    This issue was partially an expected issue and partly an uncontrollable issue which did not have much effect on the productivity of the team and completing our assigned issues.
 
 ## Summary:
-We completed all of the work, and now have our rules set out for us going forward, allowing us to take on larger workloads in future sprints without as large of a bottleneck. we
+We completed all of the work, and now have our rules set out for us going forward, allowing us to take on larger workloads in future sprints without as large of a bottleneck. the introduction to agile and scrum has been confusing at times but this has not hindered our progress.
