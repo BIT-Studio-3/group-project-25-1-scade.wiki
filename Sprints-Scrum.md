@@ -36,10 +36,11 @@ Deadline: 7/3/25
 
 * ### Eddie
 This sprint I was dedicated to redesigning the index page with updated graphics. That was successful for the most part because the only thing left is to add data/APIs to the cards. the only other thing left is to add the footer. 
-## Main issues:
 
 * ### Daniel
-   I was able to complete all the tasks set out for me, both as a member of the team and a scrum master focusing mainly on adaptability and iterability. the initial 
+   I was able to complete all the tasks set out for me, both as a member of the team and a scrum master focusing mainly on adaptability and iterability. the systems I implemented for GitHub were used successfully to keeping mistakes minimal.
+
+## Main issues:
 
 
 ## Summary:
