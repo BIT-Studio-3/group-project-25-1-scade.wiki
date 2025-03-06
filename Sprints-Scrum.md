@@ -28,7 +28,8 @@ Tasks that need to be completed by the team:
 Deadline: 7/3/25
 
 ### Sprint Review:
-
+* Aston
+During this sprint, I was able to successfully complete correcting our issue with our website being contained within two unnecessary folders, updated our CSS design to enforce a modern website aesthetic, as well as adding around 14 issues to our backlog for future sprints. I think we balanced our workload very well for a group with three new members to Scrum. We also balanced it well enough so we could complete the scrum in case we were down a team member. Enforcing Agile design principles whilst using the Scrum framework was definitely a challenge and will take some time to improve my skills with accurately following, but I can already see how implementing both of these concepts makes it more efficient to work as a team. 
 
 ### Sprint Retrospect:
 
