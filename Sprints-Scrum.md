@@ -2,23 +2,23 @@
 
 Tasks that need to be completed by the team:
 
-* ### Import Issues
+* ## Import Issues
     Import the issues from the parent repo.
 
-* ### Fix Duplicate Folder
+* ## Fix Duplicate Folder
     remove the duplicate disasters from the root of the project.
 
-* ### Create Project Board
+* ## Create Project Board
     create and populate the project board.
 
-* ### Create Coding Standards
+* ## Create Coding Standards
     create and agree on a list of coding standards based of already in place conventions
 
-* ### Research Relief Organizations
+* ## Research Relief Organizations
     Browse the internet for relief organizations that may be involved in the case of an emergency for their use in user stories and to see the data displayed on their websites.
 
 
-### Task allocation:
+## Task allocation:
 * Import Issues: Saskia
 * Fix Duplicate Folder: Aston
 * Create Project Board: Daniel
@@ -27,14 +27,14 @@ Tasks that need to be completed by the team:
 
 Deadline: 7/3/25
 
-### Sprint Review:
+## Sprint Review:
 
 
-### Sprint Retrospect:
-* ## Aston
+## Sprint Retrospect:
+* ### Aston
     During this sprint, I was able to successfully complete correcting our issue with our website being contained within two unnecessary folders, updated our CSS design to enforce a modern website aesthetic, as well as adding around 14 issues to our backlog for future sprints. I think we balanced our workload very well for a group with three new members to Scrum. We also balanced it well enough so we could complete the scrum in case we were down a team member. Enforcing Agile design principles whilst using the Scrum framework was definitely a challenge and will take some time to improve my skills with accurately following, but I can already see how implementing both of these concepts makes it more efficient to work as a team. 
 
-### Main issues:
+## Main issues:
 
 
-### Summary:
+## Summary:
