@@ -41,6 +41,9 @@ We started our project with a small but essential workload acknowledging how the
    I was able to complete all the tasks set out for me, both as a member of the team and a scrum master focusing mainly on adaptability and iterability. the systems I implemented for GitHub were used successfully to keeping mistakes minimal.
 
 * ### Saskia
+I cant give the best review as I was away for most of the week due to hospitalization. I made sure to keep in contact with my team over teams to know what they were doing and what I could help with. 
+From home and hospital I managed to research websites and colour to come up with some design changes. This allowed me to contribute to the team from home. I did manage to make it to some meetings during the week reassuring me that I was still in the loop and on track. 
+From what I know for this week we managed to complete all of the tasks we set out, the only thing that could be improved on is the layout of the website to show more important info.
     
 
 ## Main issues:
