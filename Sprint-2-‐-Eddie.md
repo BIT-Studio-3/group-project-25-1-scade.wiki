@@ -1,11 +1,12 @@
 ## Tasks that need to be completed by the team:
 
-* ### Import Issues
-    * Getting data on the home page
-    * Deploying the 
+* ### Deploying the website on Netlify 
+    * The website needs to be deployed to test staging-branch.
 
-* ### Fix Duplicate Folder
-    remove the duplicate disasters from the root of the project.
+* ### Nav Bar Redesign
+    the nav bar is not ideal because of the layers required to access the sub-disasters. needs to be fixed along with soem a vs b testing
+
+* ### Create a site map
 
 
 ## Task allocation:
