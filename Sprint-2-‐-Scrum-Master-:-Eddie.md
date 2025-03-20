@@ -23,7 +23,10 @@ Deadline: 21/3/25
 
 ## Sprint Retrospect:
 * ### Aston
-
+During the first week, my work on the navbar was made redundant since the next Friday we decided to make different changes to the navbar.
+I did finish updating the about page during my second week, but this was not enough work to justify a second week.
+Clarifying completely that the work I am doing will be final is a priority for every future sprint.
+I also need to find a better way to track and display my work.
 * ### Eddie
 
 
