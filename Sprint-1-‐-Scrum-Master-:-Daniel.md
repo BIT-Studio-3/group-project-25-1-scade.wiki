@@ -1,5 +1,3 @@
-# Sprint 1 - Scrum Master : Daniel
-
 ## Tasks that need to be completed by the team:
 
 * ### Import Issues
