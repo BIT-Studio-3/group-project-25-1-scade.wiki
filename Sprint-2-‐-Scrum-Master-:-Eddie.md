@@ -9,10 +9,10 @@
     * make the logo a link
 
 * ### Clean up the lib.
-random images are lying in there. they need to be moved
+   random images are lying in there. they need to be moved
 
 * ### Create a site map
-a site map is required to fully see the connection of the website
+   a site map is required to fully see the connection of the website
 
 ## Task allocation:
 
