@@ -8,7 +8,8 @@
     * change the logo from a image to text
     * make the logo a link
 
-* ### clean up the lib so that the random images lying in there
+* ### Clean up the lib.
+random images are lying in there. they need to be moved
 
 * ### Create a site map
 a site map is required to fully see the connection of the website
