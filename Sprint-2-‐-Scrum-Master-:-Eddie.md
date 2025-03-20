@@ -31,7 +31,8 @@ Deadline: 21/3/25
 
 
 * ### Saskia
-
+This week we learnt a lot more about how to run a sprint as a team and more of the small tasks. I made sure to keep in contact and review things for my team outside of class time. Most of the work I did this week was in class as I need help from my team, but this next week it should be easier. 
+This week I managed to fix the logo and disasters tab in the nav bar to make it more usable, i also did some style work. Unfortunately we did not add info to our home page, making the nav out only new usable feature, but next sprint we will focus on delivering a usable product to the user.
 
 ## Main issues:
 
