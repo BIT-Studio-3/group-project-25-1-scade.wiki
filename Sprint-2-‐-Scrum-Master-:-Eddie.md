@@ -5,8 +5,8 @@
 
 * ### Nav Bar Redesign
     * the nav bar is not ideal because of the layers required to access the sub-disasters. needs to be fixed along with soem a vs b testing
-* change the logo from a image to text
-* make the logo a link
+    * change the logo from a image to text
+    * make the logo a link
 
 * ### clean up the lib so that the random images lying in there
 
