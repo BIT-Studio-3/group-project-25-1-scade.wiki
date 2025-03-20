@@ -1,13 +1,19 @@
 ## Tasks that need to be completed by the team:
 
 * ### Deploying the website on Netlify 
-    * The website needs to be deployed to test staging-branch.
+    The website needs to be deployed to test staging-branch.
 
 * ### Nav Bar Redesign
-    the nav bar is not ideal because of the layers required to access the sub-disasters. needs to be fixed along with soem a vs b testing
+    * the nav bar is not ideal because of the layers required to access the sub-disasters. needs to be fixed along with soem a vs b testing
+* change the logo from a image to text
+* make the logo a link
+
+* ### clean up the lib so that the random images lying in there
 
 * ### Create a site map
+a site map is required to fully see the connection of the website
 
+* ### chance the 
 
 ## Task allocation:
 
