@@ -13,13 +13,12 @@
 * ### Create a site map
 a site map is required to fully see the connection of the website
 
-* ### chance the 
-
 ## Task allocation:
 
 Deadline: 21/3/25
 
 ## Sprint Review:
+
 
 ## Sprint Retrospect:
 * ### Aston
