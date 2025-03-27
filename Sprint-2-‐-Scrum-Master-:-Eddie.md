@@ -33,7 +33,7 @@ I also need to find a better way to track and display my work.
 I completed all the tasks assigned to me with the addition of being the scrum master. being the scrum master was a great learning experience on how to work in a team. setting up the Netlify and having that linked to a staging branch will be very beneficial to the future development of the site 
 
 * ### Daniel
-
+This week, I worked on refactoring the file system, uploading to Netlify, and site planning, which were all completed within the sprints deadline. I found that adaptable design was key to the plan as requirements from our product owner meetings give us more insight into our sites layout.
 
 * ### Saskia
 This week we learnt a lot more about how to run a sprint as a team and more of the small tasks. I made sure to keep in contact and review things for my team outside of class time. Most of the work I did this week was in class as I need help from my team, but this next week it should be easier. 
