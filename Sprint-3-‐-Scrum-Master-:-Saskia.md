@@ -40,7 +40,6 @@ For my next sprint, I will continue to focus on more substantial scripting, most
 
 
 # Main issues:
-Login page functions, but not exactly like a login page
-damage report page has not been finished (not merged)
-No warning system
-Home page info not working
+* Login page functions, but not exactly like a login page
+* damage report page has not been finished (not merged)
+* No warning system
