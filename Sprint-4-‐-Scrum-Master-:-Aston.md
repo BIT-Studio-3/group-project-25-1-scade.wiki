@@ -7,6 +7,8 @@
 
 > ### 
 
+The primary objective of this 1 week long sprint is to fix bugs still present within the website.
+
 # Task allocation:
 * Aston : Home Page
 
