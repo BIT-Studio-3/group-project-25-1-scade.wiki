@@ -8,6 +8,9 @@ No where for damages to be stored or recorded by authorized people who see it. A
 > ### Footer Bugs
 The footer isn't staying at the bottom of the page and is sometimes over information. It is also displaying empty pages.
 
+> ### Home page information
+The home page information is not displaying.
+
 # Task allocation:
 * Aston : making Home page usable, Damage report page
 
