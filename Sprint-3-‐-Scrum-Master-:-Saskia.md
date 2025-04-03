@@ -24,7 +24,10 @@ The home page information is not displaying.
 This sprint was about starting to implementing the features that our interviewee stated were most important. This included login page and damage report page. The work load may have been slightly too much, but both main issues are to a good standard so far. There were a couple problems with both issues along the way that caused the team to slow down but overall the team did a good job this sprint and everything has been done to at least the minimum that was expected.
 
 # Sprint Retrospect:
-### Aston
+### Aston:
+During this sprint, I was able to make a start on implementing new JavaScript code by creating indexcard.svelte and using it for importing information to the home page. 
+I also updated the styling of our event cards to make them more in line with our website colour palette, and updated recents events as events and added time/date functionality.
+For my next sprint, I will continue to focus on more substantial scripting, most likely optimizing the homepage further.
 
 
 ### Eddie
