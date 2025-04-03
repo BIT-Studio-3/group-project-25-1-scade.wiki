@@ -1,0 +1,40 @@
+# Tasks that need to be completed by the team:
+> ### Login feature
+Needed so that only authorized personnel can enter the site and information is stored more securely.
+
+> ### Damage Report page
+No where for damages to be stored or recorded by authorized people who see it. Also a place for others to check if there are any on going damages.
+
+> ### Footer Bugs
+The footer isn't staying at the bottom of the page and is sometimes over information. It is also displaying empty pages.
+
+# Task allocation:
+* Aston : making Home page usable, Damage report page
+
+* Eddie : Damage report page (all)
+
+* Daniel : Login page (all)
+
+* Saskia : Fixing Footer bugs, Login page design and usability
+
+# Sprint Review:
+This sprint was about starting to implementing the features that our interviewee stated were most important. This included login page and damage report page. The work load may have been slightly too much, but both main issues are to a good standard so far. There were a couple problems with both issues along the way that caused the team to slow down but overall the team did a good job this sprint and everything has been done to at least the minimum that was expected.
+
+# Sprint Retrospect:
+### Aston
+
+
+### Eddie
+
+
+### Daniel
+
+
+### Saskia
+
+
+# Main issues:
+Login page functions, but not exactly like a login page
+damage report page has not been finished (not merged)
+No warning system
+Home page info not working
