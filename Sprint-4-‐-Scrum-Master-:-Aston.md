@@ -1,9 +1,12 @@
 # Tasks that need to be completed by the team:
 > Login Page
+Login page needs to successfully redirect, and we should start implementing real login details.
 
 > Damage Page
+Damage page still requires functionality to add more records within the website and will need some way to attach damage reports to API data.
 
 > Home Page
+Home page index card id function still needs to be completed, and should update to include eruption API too.
 
 > Hamburger Menu 
 
