@@ -1,13 +1,13 @@
 # Tasks that need to be completed by the team:
-> ### 
+> Login Page
 
-> ### 
+> Damage Page
 
-> ### 
+> Home Page
 
-> ### 
+> Hamburger Menu 
 
-The primary objective of this 1 week long sprint is to fix bugs still present within the website.
+The primary objective of this 1 week long sprint is to continue incrementing our work in the previous sprint.
 
 # Task allocation:
 * Aston : Home Page
@@ -16,7 +16,7 @@ The primary objective of this 1 week long sprint is to fix bugs still present wi
 
 * Daniel : Login page, 
 
-* Saskia : 
+* Saskia : Hamburger Menu
 
 **Deadline: 11/04/2025**
 
