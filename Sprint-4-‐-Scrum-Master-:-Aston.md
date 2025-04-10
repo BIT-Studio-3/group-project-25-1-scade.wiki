@@ -29,7 +29,7 @@ insert text here
 
 # Sprint Retrospect:
 ### Aston:
-
+I wasn't able to contribute anything substantial enough to add via pull request for this short sprint, but was focused on working on trying to optimize our homepage further.
 
 ### Eddie:
 
