@@ -31,7 +31,7 @@ For my next sprint, I will continue to focus on more substantial scripting, most
 
 
 ### Eddie
-
+This week I was tasked with creating a damage report database, the database was a requirement from a user-story. the database has a basic front-end and back-end to it. I got up to the stage of testing out using cookies
 
 ### Daniel
 
