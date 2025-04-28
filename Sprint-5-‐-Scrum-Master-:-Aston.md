@@ -1,12 +1,12 @@
 ## Tasks that need to be completed by the team:
 
-* ### 
+* ### Adaptive Navigation
     
 
-* ### 
+* ### Damage Records
     
 
-* ### 
+* ### Fix Redirect 
     
 
 * ### 
