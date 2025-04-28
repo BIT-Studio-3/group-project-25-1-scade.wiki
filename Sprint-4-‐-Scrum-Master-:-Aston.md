@@ -6,18 +6,18 @@
 * ### Damage Records
     
 
-* ### Fix Redirect 
+* ### Optimize login page
     
 
-* ### 
+* ### Update about-page form to svelte form
     
 
 
 ## Task allocation:
-* 
-* 
-* 
-* 
+* Saskia: Adaptive Navigation
+* Edward: Damage Records
+* Daniel: Optimize login page
+* Aston:  Update about-page form to svelte form
 
 
 Deadline: 09/05/2025
