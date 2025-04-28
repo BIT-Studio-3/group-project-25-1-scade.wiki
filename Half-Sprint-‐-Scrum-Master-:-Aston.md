@@ -31,13 +31,13 @@ We were able to push an update that contains login functionality to both main an
 ### Aston:
 I wasn't able to contribute anything substantial enough to add via pull request for this short sprint, but was focused on working on trying to optimize our homepage further.
 
-### Eddie:
+### Eddie: Check Sprint 3 retrospective
 
 
-### Daniel:
+### Daniel: Check Sprint 3 retrospective
 
 
-### Saskia:
+### Saskia: Check Sprint 3 retrospective
 
 
 # Main issues:
