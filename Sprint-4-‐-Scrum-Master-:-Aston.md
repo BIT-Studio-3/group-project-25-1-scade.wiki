@@ -25,7 +25,7 @@ We still need to implement comprehensive responsive design within our staging br
 **Deadline: 11/04/2025**
 
 # Sprint Review:
-We weren't able to complete our main assigned tasks within the short span of a week, these tasks will be used for the next sprint
+We were able to push an update that contains login functionality to both main and staging. 
 
 # Sprint Retrospect:
 ### Aston:
