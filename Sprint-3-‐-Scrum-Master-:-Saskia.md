@@ -34,7 +34,7 @@ For my next sprint, I will continue to focus on more substantial scripting, most
 This week I was tasked with creating a damage report database, the database was a requirement from a user-story. the database has a basic front-end and back-end to it. I got up to the stage of testing out using cookies
 
 ### Daniel
-
+I created the login page to the studio principle of creating the minimal function version of software. This will leave room to go back and optimize and iterate on the login method and code. I also pair coded helping two others to complete work on the java and svelte code on the login and make everything awesome 
 
 ### Saskia:
 In this Sprint I was the Scrum Master. During this time I worked on some bug fixes and the login page. I fixed the Footer bug making stay at the bottom of the page and did a lot of CSS work on the login page. I also helped with some of the functionality. I felt struggled a bit with being scrum master and doing the normal work load, but if I am to do it again I feel I will do better. Next sprint I hope to focus on further improving the login page so that it is usable.
