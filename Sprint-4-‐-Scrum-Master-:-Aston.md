@@ -36,7 +36,7 @@ Deadline: 09/05/2025
    
 
 * ### Saskia
-   
+   This Sprint I made the Navigation bar adaptive for mobile device view. It is not yet perfect as my other code was not pushed in time but it works as intended. I struggled with making the Hamburger menu open, but after that problem was solved the rest was quite simple. Next sprint I hope to implement the last navigation bar features (such as logout and the style).
     
 
 ## Main issues:
