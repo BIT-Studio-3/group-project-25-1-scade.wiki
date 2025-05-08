@@ -27,7 +27,7 @@ Deadline: 09/05/2025
 
 ## Sprint Retrospect:
 * ### Aston
-    
+    For my first sprint as scrum master, I was able to keep up to date with the work my team was doing through teams and meetings in person. I also made sure to use teams to keep any members not in class up to date with the progress we had made. I was able to update the about form to a svelte form, and were able to implement cookie functionality after a collaborative code review. We have also started to integrate a code review template that considers our coding standards into practice. 
 
 * ### Eddie
     This sprint I was working on the damage record, This was rather hard for me as I am not the best at back end so it was decided that I would make the front end. the big thing was removing the table anchor tags and styling the form. the from was also put on a new branch to update it with the new additions in staging.
