@@ -4,8 +4,7 @@
 **General**
 
 * PR has a clear and stated purpose:
-  
-   
+ 
 * Code was reviewed before opening the PR:
    
 
