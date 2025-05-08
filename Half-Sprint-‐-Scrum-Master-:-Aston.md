@@ -1,3 +1,4 @@
+NOTE: This half sprint refers to our work during our third week of sprint 3. Further reflection can be found on the sprint 3 review.
 The primary objective of this 1 week long sprint is to continue incrementing our work in the previous sprint.
 
 # Tasks that need to be completed by the team:
