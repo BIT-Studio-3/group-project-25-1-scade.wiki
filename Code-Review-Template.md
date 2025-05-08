@@ -1,3 +1,6 @@
+Absolutely! Here's the version with an extra space before each new sentence to ensure proper line spacing when pasted into GitHub:
+
+---
 
 ### **PR Review Checklist**
 
@@ -61,4 +64,4 @@ Branch name follows standard format (e.g., `feature/T-123-task-name`):
 
 ---
 
-Let me know if you'd like this converted into a downloadable Markdown file or integrated into a GitHub template format.
+Let me know if you'd like this saved or shared as a Markdown file too.
