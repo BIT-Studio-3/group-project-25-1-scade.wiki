@@ -4,8 +4,7 @@
 **General**
 
 * PR has a clear and stated purpose:
-   
-* Team notified if merging into `main`:
+  
    
 * Code was reviewed before opening the PR:
    
@@ -44,16 +43,7 @@
 
 * Code is tested locally or in a staging environment:
    
-* Automated tests are included or updated where appropriate:
-   
-
-**Code Review Feedback**
-
-* Reviewer has understood the code before giving feedback:
-   
-* Feedback is constructive and clear:
-   
-* All review comments and suggestions have been addressed:
+* Automated Netlify tests are completed successfully and the deploy logs are previewable:
    
 
 **Collaboration**
@@ -66,5 +56,8 @@
 **Branch Naming**
 
 * Branch name follows standard format (e.g., `feature/T-123-task-name`):
+
+**Code Review Notification**
+* Reviewer has notified the coder of the completed code review: 
    
 
