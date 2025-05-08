@@ -30,7 +30,7 @@ Deadline: 09/05/2025
     
 
 * ### Eddie
-    
+    This sprint I was working on the damage record, This was rather hard for me as I am not the best at back end so it was decided that I would make the front end. the big thing was removing the table anchor tags and styling the form. the from was also put on a new branch to update it with the new additions in staging.
 
 * ### Daniel
    
