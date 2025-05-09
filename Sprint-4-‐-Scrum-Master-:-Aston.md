@@ -23,7 +23,7 @@ The about page form needs to be updated to a svelte form in order to correctly s
 Deadline: 09/05/2025
 
 ## Sprint Review:
-
+This sprint was a mix between issues that were larger than what could be accomplished within a two week period and some tasks that we were able to successfully complete and integrate into staging branch. This sprint helped us develop the scope of our project with understanding the complexity or lack thereof for some of our tasks required to finish our project. Our primary focus for the next sprint will be expanding our progress on our in-completed tasks.
 
 ## Sprint Retrospect:
 * ### Aston
