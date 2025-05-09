@@ -40,11 +40,8 @@ This sprint was a mix between issues that were larger than what could be accompl
     
 
 ## Main issues:
-   * ### 
+   * ### Damage Records
     
-   * ### 
-    
-   * ### 
-    
+   * ### Optimize Login Page
 
-## Summary:
+    
