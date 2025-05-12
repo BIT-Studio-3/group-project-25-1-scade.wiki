@@ -28,10 +28,10 @@
     add post functionality to the api
 
 ## Task allocation:
-* 
-* 
-* 
-* 
+* Daniel: Damage Records
+* Aston: Remove pages, nav buttons, nav spacing, profile page.
+* Saskia: Login api
+* Eddy: Damage records api, index api
 
 
 Deadline: 23/05/2025
