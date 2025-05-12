@@ -1,31 +1,31 @@
 ## Tasks that need to be completed by the team:
 
 * ### Implement logout button in nav
-    
+    Add profile related buttons to the nav bar
 
 * ### Divide nav bar by function
-    
+    Group nav elements and space them around using flexbox
 
-* ### damage records
-    
+* ### Damage records
+    Handle and display damage records
 
 * ### Remove pages
-    
+    Remove events, recent events, disasters and about pages
 
-* ### profile settings page
-    
+* ### Profile settings page
+    Create a page to display and edit user information
 
 * ### Login (API)
-    
+    Add login functionality to the api
 
 * ### Index (API)
-    
+    Add get functionality to the api
 
 * ### Damage (API)
-    
+    Add get and post functionality to the api
 
 * ### Contact (API)
-    
+    add post functionality to the api
 
 ## Task allocation:
 * 
