@@ -41,7 +41,7 @@ Deadline: 23/05/2025
 
 ## Sprint Retrospect:
 * ### Aston
-    
+    This week, I was able to remove all the redundant pages still held within our website and added tab titles to our pages. I am still currently working on implementing basic profile functionality within the navbar, which I have made significant progress on. As soon as this is completed, I can then work on dividing the navbar into appropriate groups. I need to work on my skills with svelte scripting compared to JavaScript as I've found this is a recurring problem I'm facing. 
 
 * ### Eddie
    this week the damage database was finally completed. both font end and back end was created. overall I am very happy with how It turned out, this has been in the works for the last 2 sprints. However there are some more modifications I would like and that's a dropdown like address bar. another thing is a getting the location put on the map (the map needs to be added first).
