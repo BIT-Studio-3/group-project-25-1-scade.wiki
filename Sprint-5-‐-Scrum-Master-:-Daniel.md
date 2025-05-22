@@ -47,7 +47,7 @@ Deadline: 23/05/2025
    this week the damage database was finally completed. both font end and back end was created. overall I am very happy with how It turned out, this has been in the works for the last 2 sprints. However there are some more modifications I would like and that's a dropdown like address bar. another thing is a getting the location put on the map (the map needs to be added first).
 
 * ### Daniel
-   
+   For this sprint Iworked on the disasters page and getting it prepared for use with the API.
 
 * ### Saskia
    This sprint I worked on the backend Login API. While I haven't finished it yet I have made some good progress in setting it up. I am struggling with getting multiple users to work, but hopefully by continuing to upgrade this next week it will be done and working. Aston has also been a good help by working on the logout.
