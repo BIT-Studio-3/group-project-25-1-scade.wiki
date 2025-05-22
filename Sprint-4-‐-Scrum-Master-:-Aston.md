@@ -33,7 +33,7 @@ This sprint was a mix between issues that were larger than what could be accompl
     This sprint I was working on the damage record, This was rather hard for me as I am not the best at back end so it was decided that I would make the front end. the big thing was removing the table anchor tags and styling the form. the from was also put on a new branch to update it with the new additions in staging.
 
 * ### Daniel
-   
+   This sprint I realized I was putting too much effort into code that was going to be replaced in the future, which led me to cutting back on the issues for this sprint. instead of the originally planned three issues to do with tying up the hardcoded version of the login page, I worked on implementing groups into the structure of the website and used a layout.server.js file to remove a large amount of repeated code.
 
 * ### Saskia
    This Sprint I made the Navigation bar adaptive for mobile device view. It is not yet perfect as my other code was not pushed in time but it works as intended. I struggled with making the Hamburger menu open, but after that problem was solved the rest was quite simple. Next sprint I hope to implement the last navigation bar features (such as logout and the style).
