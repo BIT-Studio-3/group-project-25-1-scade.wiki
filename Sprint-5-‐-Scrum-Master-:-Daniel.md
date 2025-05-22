@@ -44,7 +44,7 @@ Deadline: 23/05/2025
     
 
 * ### Eddie
-    
+        this week the damage database was finally completed. both font end and back end was created. overall I am very happy with how It turned out, this has been in the works for the last 2 sprints. However there are some more modifications I would like and that's a dropdown like address bar. another thing is a getting the location put on the map (the map needs to be added first).
 
 * ### Daniel
    
