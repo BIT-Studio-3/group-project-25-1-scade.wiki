@@ -50,7 +50,7 @@ Deadline: 23/05/2025
    
 
 * ### Saskia
-   
+   This sprint I worked on the backend Login API. While I haven't finished it yet I have made some good progress in setting it up. I am struggling with getting multiple users to work, but hopefully by continuing to upgrade this next week it will be done and working. Aston has also been a good help by working on the logout.
     
 
 ## Main issues:
